@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #ff4444;
+}
+
+.video-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.video-card {
+    background: #1e1e1e;
+    border-radius: 10px;
+    padding: 10px;
+    width: 250px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.video-card:hover {
+    transform: scale(1.05);
+}
+
+.video-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 10px 0 5px 0;
+}
+
+p {
+    font-size: 14px;
+    color: #ccc;
+}
+
+span {
+    display: block;
+    margin-top: 5px;
+    color: gold;
+}
